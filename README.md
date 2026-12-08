@@ -2,7 +2,7 @@
 
 I'm a Stock and Data Integrity Manager at a regulated UK medical device manufacturer. I look after inventory accuracy across several sites and an outsourced (3PL) warehouse, and supply chain master data in Epicor Kinetic.
 
-This page describes the automation I built for that work. The code isn't published here while I get my employer's approval to share it.
+This page describes the automation I built for that work.
 
 ## The problem
 
