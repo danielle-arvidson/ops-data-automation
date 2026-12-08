@@ -41,6 +41,7 @@ The one exception is an optional step, off by default, that drafts plain-English
 - **Power BI:** a year-end stock take report that tracks every count difference from count to correction and checks posted corrections against the ERP.
 - **Excel control:** an adjustment approval form that flags write-offs already covered by the finance provision before anyone signs.
 - **Power Automate:** a desktop flow that files 15 recurring 3PL reports from a shared inbox, and a Microsoft Form, SharePoint list and cloud flows that replaced email requests to the master data team with one tracked queue.
+- **Power Automate:** a discrepancy log for differences between the ERP and the 3PL. Each case is a row in a SharePoint list. One cloud flow, run from the row, asks the 3PL for a batch trace and marks the case as waiting. A second flow picks up the reply from the shared inbox, finds the case from an ID in the subject line, attaches the file to it and moves it to investigating. Every case and its evidence now sit in one place, not across an inbox.
 
 ## Skills used
 
