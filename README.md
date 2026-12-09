@@ -22,6 +22,12 @@ Each tool is a small desktop window written for non-technical colleagues. They r
 
 Together the first three save about 1,985 hours a year at minimum volumes.
 
+## Handover and maintenance
+
+The tools don't depend on me to run. Each Python tool sits on the team's shared drive with its own SOP, and the KPI reports from the reconciliation tools are saved there too. The report filing flow is set up on a second coordinator's PC as well as mine.
+
+Each tool also has a maintenance note for whoever fixes it: what it depends on, what usually breaks it and how to check it after a change. The most common failure for all of them is a change to an input file's layout, from the ERP or the 3PL. The planned move from Epicor to SAP will replace every ERP export, so each tool's input mapping will need rewriting and retesting before go-live.
+
 Problems the tools handle that the manual process kept getting wrong:
 
 - **Leading zeros.** One system drops them and the other keeps them. Matching ignores them, but won't guess if two different codes would collapse into one.
@@ -40,7 +46,7 @@ The one exception is an optional step, off by default, that drafts plain-English
 
 - **Power BI:** a year-end stock take report that tracks every count difference from count to correction and checks posted corrections against the ERP.
 - **Excel control:** an adjustment approval form that flags write-offs already covered by the finance provision before anyone signs.
-- **Power Automate:** a desktop flow that files 15 recurring 3PL reports from a shared inbox, and a Microsoft Form, SharePoint list and cloud flows that replaced email requests to the master data team with one tracked queue.
+- **Power Automate:** a desktop flow that files 15 recurring 3PL reports from a shared inbox (run on two PCs), and a Microsoft Form, SharePoint list and cloud flows that replaced email requests to the master data team with one tracked queue.
 - **Power Automate:** a discrepancy log for differences between the ERP and the 3PL. Each case is a row in a SharePoint list. One cloud flow, run from the row, asks the 3PL for a batch trace and marks the case as waiting. A second flow picks up the reply from the shared inbox, finds the case from an ID in the subject line, attaches the file to it and moves it to investigating. Every case and its evidence now sit in one place, not across an inbox.
 
 ## Skills used
